@@ -1,4 +1,4 @@
-# AI Based Shape Sorting System using Raspberry Pi
+#  Based Shape Sorting System using Raspberry Pi
 | Raspberry Pi 4 | Main controller |
 | USB Webcam | Captures objects |
 | Servo Motor | Controls sorting flap |
